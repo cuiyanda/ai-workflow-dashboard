@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-workflow"
+version = "0.1.0"
+description = "AI-driven software development workflow dashboard"
+requires-python = ">=3.9"
+dependencies = [
+    "fastapi>=0.111.0",
+    "uvicorn[standard]>=0.29.0",
+    "openai>=1.30.0",
+    "click>=8.1.0",
+    "python-multipart>=0.0.9",
+]
+
+[project.scripts]
+ai-workflow = "ai_workflow.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ai_workflow*"]
+
+[tool.setuptools.package-data]
+ai_workflow = ["static/**/*"]

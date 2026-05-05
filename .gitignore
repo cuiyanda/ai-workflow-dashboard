@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# 环境变量（绝对不提交）
+.env
+.env.*
+
+# 本地配置
+~/.ai-workflow/
+
+# Node
+frontend/node_modules/
+frontend/.vite/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
